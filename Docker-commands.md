@@ -49,3 +49,17 @@ somkiat/app:0.0.0
 // Private/own registry server (192.168.1.123)
 192.168.1.123/app:0.0.0
 ```
+
+### Create container
+```
+docker container stop backend
+docker container rm backend
+docker container run -d --name backend -p 4001:4000 thanawadeetithada/app:0.0.0
+docker container ps
+docker container logs backend   
+```
+
+### Access to container
+```
+docker container exec -it backend bash
+```
